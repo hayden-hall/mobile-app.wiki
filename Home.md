@@ -1,0 +1,19 @@
+# Hayden Hall
+
+Hayden Hall is a 50-year-old social service charity based in Darjeeling, West Bengal, India. It began, in 1969, as a project of the local Catholic Church to help young college students understand the lives of those less fortunate than themselves. However, its founder, Father Edgar Burns, expanded the program over the years to include direct services to mothers, children and the elderly. 
+
+One of the most extensive programs and one of the longest running is the Mother and Child Health Care Program. This was constructed on the United Nations’ premise that newborn children, through the age of five, should have steadily increasing weights, and that if we could identify children losing weight, we could take immediate steps to rectify the problems each child faced. 
+
+This meant that health workers, now called Community Development Workers (CDWs), were trained to visit each household in their areas, weigh the children, assess the other issues in the household. Over the past 50 years, the Darjeeling area, largely as a consequence of this program, has seen a decline in infant mortality as compared with the rest of India.
+
+# Mother Child Program Today
+Today, training programs are still being held, and CDWs are still visiting families. However, all the data collection that can truly track the progress “on the road to health” for mothers, children, and the elderly is recorded in notebooks with pens or pencils. Every month, CDWs gather for a two-day marathon data meetings, manually counting the new mothers, new children, numbers on the road to health, etc. Literally, counting each data point one by one. Clearly, this leads to errors, but it also makes the data difficult to visualize. It’s hard to assess the program outcomes with such antiquated methods. 
+
+Meanwhile, the organization, with the pro bono help of MVP Trish Perkins, has implemented Salesforce and the NPSP in order to track outcomes. CDWs who live within walking distance of the main office bring their data, written by hand, on each health visit into the office where two data entry workers enter their data into the system. This method has been in operation for the past three years. While it is not fully efficient, it has impressed the Executive Director, Fr. Paul D’Souza. For the first time, he has begun to have a clear idea, through a monthly dashboard, of where his organization really is, with respect to accomplishing the organization’s mission to save children’s lives and raise their mothers and families out of poverty.
+
+# Hayden Hall’s Future and Beyond
+The organization, with Fr. Paul’s support, is convinced that a mobile app, equipped with the visit and new constituent forms, that would integrate with a Survey Object in Salesforce, is needed. It would save many hours of manual data counting and collating, typing into a spreadsheet every month. It would make possible even earlier identification of problems, chronic health issues, even identify children at risk for abuse or sale. It is simply not enough that the 11 CDWs close to Darjeeling have their data in the system. All the trained workers’ data is important—for program decision-making as well as reporting to donors and supporters. 
+
+There are other Mobile Apps that integrate with Salesforce, but none of them are affordable for the organizations that are not funded by the United Nations or the big International NGOs. Sometimes the cost is so high, it represents a full-time salaried position at these local organizations like Hayden Hall. 
+
+The first step is to get the mobile app working for Hayden Hall, but there is considerable interest in other orgs for an app like this one—a mobile app that can be used offline, even when phone connectivity doesn’t exist, and then, when the worker is back in range of the internet, either by phone or by wifi, the data can go directly into Salesforce. 
