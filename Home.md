@@ -4,4 +4,10 @@ Welcome to the Hayden Hall Mobile App wiki. This wiki is primarily for people wh
 
 ## For administrators
 
+* [Testing Instruction](./Testing-Instruction)
+* Build and Distribution Instruction
+
 ## For developers
+* Application Architecture
+* Screens
+* [Local Database](./Local-Database)
