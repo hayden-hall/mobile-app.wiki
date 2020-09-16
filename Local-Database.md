@@ -21,7 +21,6 @@ Manage page layout sections and fields on the sections. Note that the table is n
 |-|-|-|
 |localId| text, primary key, auto incremented | Unique key for page layout field metadata locally stored|
 |pageLayoutId | text ||
-|pageLayoutLabel | text ||
 |sectionLabel | text ||
 |fieldName | text || 
 |fieldLabel | text || 
