@@ -5,11 +5,26 @@ Table name uses upper camel case and fields use lower camel case.
 ### RecordType
 |Field|Type|Description|
 |-|-|-|
-|developerName| string, primary key | |
-|name| string | |
-|recordTypeId | string | |
-|layoutId | string | |
+|name| text, primary key | |
+|label| text | |
+|recordTypeId | text | |
+|layoutId | text | |
 
-### PageLayout
+### PageLayoutItem
+Manage page layout sections and fields on the sections. Note that the table is not normalized for simplicity.
+
+|Field|Type|Description|
+|-|-|-|
+|localId| text, primary key, auto incremented | Unique key for page layout field metadata locally stored|
+|pageLayoutId | text ||
+|pageLayoutLabel | text ||
+|sectionLabel | text ||
+|fieldName | text || 
+|fieldLabel | text || 
+|fieldType | text ||
 
 ### Survey
+|Field|Type|Description|
+|-|-|-|
+|localId| string, primary key, auto incremented |Unique key for survey locally stored|
+|(Fields in your survey object)| | |
