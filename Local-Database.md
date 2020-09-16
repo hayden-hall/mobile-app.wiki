@@ -9,3 +9,7 @@ Table name uses upper camel case and fields use lower camel case.
 |name| string | |
 |recordTypeId | string | |
 |layoutId | string | |
+
+### PageLayout
+
+### Survey
