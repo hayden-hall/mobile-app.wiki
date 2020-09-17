@@ -1,6 +1,7 @@
 The mobile app use `expo-sqlite` to store survey records and page layout metadata locally.
 
 * [RecordType](#recordtype)
+* [PageLayoutSection](#pagelayoutsection)
 * [PageLayoutItem](#pagelayoutitem)
 * [Survey](#survey)
 
@@ -14,14 +15,21 @@ Table name uses upper camel case and fields use lower camel case.
 |recordTypeId | text | |
 |layoutId | text | |
 
-### PageLayoutItem
-Manage page layout sections and fields on the sections. Note that the table is not normalized for simplicity.
+### PageLayoutSection
+Manage page layout sections.
 
 |Field|Type|Description|
 |-|-|-|
-|localId| text, primary key, auto incremented | Unique key for page layout field metadata locally stored|
-|pageLayoutId | text ||
+|id| text, primary key | Section Id|
+|layoutId | text ||
 |sectionLabel | text ||
+
+### PageLayoutItem
+Manage page layout items on the section
+
+|Field|Type|Description|
+|-|-|-|
+|sectionId| text, foreign key ||
 |fieldName | text || 
 |fieldLabel | text || 
 |fieldType | text ||
