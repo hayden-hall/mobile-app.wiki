@@ -5,22 +5,22 @@
 ## Install git (for Windows)
 https://gitforwindows.org/
 
-## Install yarn
+## 1. Install yarn
 https://classic.yarnpkg.com/en/docs/install
 
-## Clone the repository
+## 2. Clone the repository
 ```
 git clone https://github.com/hayden-hall/mobile-app.git
 ```
 
-## Install plugins
+## 3. Install plugins
 On the mobile app directory, run the following command.
 
 ```
 yarn install
 ```
 
-## Create environment variable
+## 4. Create environment variable
 Create `.env` file as follows. Please do **NEVER** expose this file in public.
 
 ```
