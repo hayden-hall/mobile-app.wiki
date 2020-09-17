@@ -1,4 +1,7 @@
-# Prepare environment
+* [Setup](#setup)
+* [Run the app](#run-the-app)
+
+# Setup
 ## Install git (for Windows)
 https://gitforwindows.org/
 
@@ -11,14 +14,29 @@ git clone https://github.com/hayden-hall/mobile-app.git
 ```
 
 ## Install plugins
-On the mobile app directory, run
+On the mobile app directory, run the following command.
+
 ```
 yarn install
 ```
 
+## Create environment variable
+Create `.env` file as follows. Please do **NEVER** expose this file in public.
+
+```
+LOGIN_API_URL=YOUR_URL_OF_HEROKU_APP
+REFRESH_KEY=YOUR_PASSPHRASE_IN_HEROKU_APP
+SURVEY_OBJECT=Survey__c
+LOGGING_LEVEL=DEBUG
+```
+
 # Run the app
+On the mobile app directory, run the following command.
+
 ```
 yarn start
 ```
+
 The new browser tab will open. Scan the QR code bottom left. The app will launch on your device. 
+
 ![image](https://user-images.githubusercontent.com/1404346/93421062-58db6e00-f8eb-11ea-9446-a4059cc94179.png)
