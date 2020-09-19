@@ -39,3 +39,11 @@ Manage page layout items on the section
 |-|-|-|
 |localId| string, primary key, auto incremented |Unique key for survey locally stored|
 |(Fields in your survey object)| | |
+
+### Localization
+|Field|Type|Description|
+|-|-|-|
+|localId| string, primary key, auto incremented ||
+|type|string|'RecordType', 'PageLayoutSection', or 'PageLayoutItem' |
+|name|string|Original record type API name, section label, or field API name|
+|label|string|Translated label|
