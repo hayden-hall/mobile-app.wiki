@@ -49,6 +49,6 @@ On the mobile app directory, run the following command.
 yarn start
 ```
 
-The new browser tab will open. Scan the QR code bottom left. The app will launch on your device. 
+The new browser tab will open. Scan the QR code bottom left. The app will launch on your device. Make sure that your computer and mobile device are connected to the same network.
 
 ![Metro bundler](https://user-images.githubusercontent.com/1404346/93891832-cdb50a80-fd26-11ea-82c6-8852d08b5fbc.png)
