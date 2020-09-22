@@ -3,7 +3,7 @@
 * [Run the app](#run-the-app)
 
 # Prerequisite
-Go to https://expo.io/ and sign up. And download Expo client in your [iOS](https://apps.apple.com/jp/app/expo-client/id982107779)/[Android]( https://play.google.com/store/apps/details?id=host.exp.exponent) device
+Go to https://expo.io/ and sign up. Then download Expo client in your [iOS](https://apps.apple.com/jp/app/expo-client/id982107779)/[Android]( https://play.google.com/store/apps/details?id=host.exp.exponent) device.
 
 # Setup
 ## 1. Install git (for Windows)
