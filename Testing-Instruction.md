@@ -1,26 +1,37 @@
 * [Setup](#setup)
 * [Run the app](#run-the-app)
 
+# Prerequisite
+Go to https://expo.io/ and sign up. And download Expo client in your [iOS](https://apps.apple.com/jp/app/expo-client/id982107779)/[Android]( https://play.google.com/store/apps/details) device
+
 # Setup
 ## 1. Install git (for Windows)
 https://gitforwindows.org/
 
-## 2. Install yarn
+## 2. Install node.js
+https://nodejs.org/en/
+
+## 3. Install yarn
 https://classic.yarnpkg.com/en/docs/install
 
-## 3. Clone the repository
+## 4. Install expo-cli
+```
+yarn add global expo-cli
+```
+
+## 5. Clone the repository
 ```
 git clone https://github.com/hayden-hall/mobile-app.git
 ```
 
-## 4. Install plugins
+## 6. Install plugins
 On the mobile app directory, run the following command.
 
 ```
 yarn install
 ```
 
-## 5. Create environment variable
+## 7. Create environment variable
 Create `.env` file as follows. Please do **NEVER** expose this file in public.
 
 ```
