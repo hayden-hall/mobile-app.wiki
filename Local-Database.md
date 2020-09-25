@@ -34,7 +34,7 @@ Manage page layout items on the section
 |fieldLabel | text || 
 |fieldType | text ||
 
-### Picklist
+### PicklistValue
 Manage Picklist options
 |Field|Type|Description|
 |-|-|-|
@@ -42,13 +42,6 @@ Manage Picklist options
 |fieldName | text |Picklist file API name | 
 |label | text |Display label of picklist option| 
 |value | text |API Name of picklist option |
-
-|Field|Type|Description|
-|-|-|-|
-|sectionId| text, foreign key ||
-|fieldName | text || 
-|fieldLabel | text || 
-|fieldType | text ||
 
 ### Survey
 |Field|Type|Description|
