@@ -5,7 +5,7 @@ Welcome to the Hayden Hall Mobile App wiki. This wiki is primarily for people wh
 ## For administrators
 
 * [Testing Instruction](./Testing-Instruction)
-* Configuration
+* [Configuration](./Configuration)
 * Build and Distribution Instruction
 
 ## For developers
