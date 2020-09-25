@@ -34,6 +34,22 @@ Manage page layout items on the section
 |fieldLabel | text || 
 |fieldType | text ||
 
+### Picklist
+Manage Picklist options
+|Field|Type|Description|
+|-|-|-|
+|localId| text, foreign key ||
+|fieldName | text |Picklist file API name | 
+|label | text |Display label of picklist option| 
+|value | text |API Name of picklist option |
+
+|Field|Type|Description|
+|-|-|-|
+|sectionId| text, foreign key ||
+|fieldName | text || 
+|fieldLabel | text || 
+|fieldType | text ||
+
 ### Survey
 |Field|Type|Description|
 |-|-|-|
@@ -45,5 +61,5 @@ Manage page layout items on the section
 |-|-|-|
 |localId| string, primary key, auto incremented ||
 |type|string|'RecordType', 'PageLayoutSection', or 'PageLayoutItem' |
-|name|string|Original record type API name, section label, or field API name|
+|name|string|Original record type API name, section label,<br>or field API name|
 |label|string|Translated label|
