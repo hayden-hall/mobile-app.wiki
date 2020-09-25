@@ -3,6 +3,7 @@
 - [About this project](./About)
 - For administrators
   - [Testing Instruction](./Testing-Instruction)
+  - [Configuration](./Configuration)
   - Build and Distribution Instruction
 - For developers
   - Contribution Guideline
