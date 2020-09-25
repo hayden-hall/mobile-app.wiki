@@ -3,7 +3,9 @@ The mobile app use `expo-sqlite` to store survey records and page layout metadat
 * [RecordType](#recordtype)
 * [PageLayoutSection](#pagelayoutsection)
 * [PageLayoutItem](#pagelayoutitem)
+* [PicklistValue](#picklistvalue)
 * [Survey](#survey)
+* [Localization](#localization)
 
 ## Tables
 Table name uses upper camel case and fields use lower camel case.
