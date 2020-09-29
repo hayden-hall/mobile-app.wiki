@@ -23,4 +23,9 @@ Survey form is generated based on the page layout assigned to the record type se
 
 <img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="80%" />
 
-### Localization
+## Localization
+The mobile app access to Salesforce with single integration user so the each mobile app user cannot utilize Salesforce standard translation mechanism. `Localization__mdt` custom metadata records are used to display localized labels for record types, section labels and field labels.
+
+<img src="https://user-images.githubusercontent.com/1404346/94517581-3a6a6080-0263-11eb-8416-a7efa9822451.png" width="80%" >
+
+For app embedded localization, see [src/config/locale/](https://github.com/hayden-hall/mobile-app/tree/master/src/config/locale) folder.
