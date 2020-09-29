@@ -1,7 +1,7 @@
-* App Images
-* Configuration
-  * Record Type
-  * Page Layout
+* [App Images](#app-images)
+* [Configuration](#configuration)
+  * [Record Type](#record-type)
+  * [Page Layout](#page-layout)
   * Localization
 
 ## App Images
