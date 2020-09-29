@@ -14,10 +14,13 @@ Survey record types are synced to 'Survey Type Picker' screen and survey page la
 <img src="https://user-images.githubusercontent.com/1404346/94515240-15bfba00-025e-11eb-8459-20b4e01ccf1e.png" width="300"/>
 
 ## Record Type
-Active record types are rendered in 'Survey Type Picker' screen. Currently, the mobile app doesn't support `Master` record type. Make sure your survey object has at least one custom record type.
+Active record types are displayed in 'Survey Type Picker' screen. Currently, the mobile app doesn't support `Master` record type. Make sure your survey object has at least one custom record type.
 
 <img src="https://user-images.githubusercontent.com/1404346/94515195-ff196300-025d-11eb-94a9-931424fd4172.png" width="80%" />
 
 ## Page Layout
+Survey form is generated based on the page layout assigned to the record type selected in previous screen and the profile of the integration user. Only sections visible in Edit Page are displayed in the screen. For example, [Information] section is not displayed in the mobile app because it's not visible in edit page.
+
+<img src="https://user-images.githubusercontent.com/1404346/94516868-c11e3e00-0261-11eb-808e-8bfff9c98e8a.png" width="80%" />
 
 ### Localization
