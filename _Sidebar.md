@@ -1,5 +1,6 @@
 # Hayden Hall Mobile App Reference
 
+- [Home](./)
 - [About this project](./About)
 - For administrators
   - [Testing Instruction](./Testing-Instruction)
