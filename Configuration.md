@@ -11,7 +11,7 @@
 ## Configuration
 Survey record types are synced to 'Survey Type Picker' screen and survey page layouts are synced to 'Survey Editor' screen. These metadata are refreshed after login, or by `Reload Metadata` button on 'Settings' screen.
 
-<img src="https://user-images.githubusercontent.com/1404346/94515240-15bfba00-025e-11eb-8459-20b4e01ccf1e.png" width="300"/>
+<img src="https://user-images.githubusercontent.com/1404346/94515240-15bfba00-025e-11eb-8459-20b4e01ccf1e.png" width="250"/>
 
 ## Record Type
 Active record types are displayed in 'Survey Type Picker' screen. Currently, the mobile app doesn't support `Master` record type. Make sure your survey object has at least one custom record type.
